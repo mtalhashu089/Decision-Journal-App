@@ -1,0 +1,16 @@
+node_modules/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+.env
+*.log
+.DS_Store
+.vercel
+.playwright-mcp/
+
+.env.*
+!.env.example
+.npmrc
+*.sqlite*
+*.db*
+!data/.gitkeep
