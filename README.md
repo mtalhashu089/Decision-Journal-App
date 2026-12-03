@@ -83,3 +83,10 @@ Muhammad Abdullah (F25CSC108), Muhammad Talha (F25CSC089), Issac Shamoon (F25CSC
 
 ## Submission and public hosting
 Use `npm ci` for reproducible installation, then `npm start`. The data directory is created automatically. Do not run demo mode on a public host. The team reports successful external registration, login, decision persistence and restart testing. Windows Task Scheduler runs start-server.bat at startup; Tailscale Funnel forwards HTTPS to port 3000. The public URL is not guaranteed to be continuously available. Admin access is optional and configured locally using `npm run make-admin` (see server/make-admin.js). Do not commit live databases or credentials. See docs for the SRS, tools and test evidence.
+
+## Project Access Links
+
+- [Open Live Decision Journal Web App](https://pk-mp14l7at.tail2023f0.ts.net/)
+- [View GitHub Repository](https://github.com/mtalhashu089/Decision-Journal-App)
+- [View Project Links](PROJECT_LINKS.md)
+
